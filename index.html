@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUCKSON BWALYA - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo-container" onclick="showSection('home')">
+            <svg width="60" height="60" viewBox="0 0 100 100" class="animated-logo" id="logo">
+                <defs>
+                    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#3B82F6" />
+                        <stop offset="50%" stop-color="#10B981" />
+                        <stop offset="100%" stop-color="#3B82F6" />
+                    </linearGradient>
+                    <filter id="glow">
+                        <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                        <feMerge>
+                            <feMergeNode in="coloredBlur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+                <circle cx="50" cy="50" r="45" fill="none" stroke="url(#logoGradient)" stroke-width="2" opacity="0.3"/>
+                <text x="22" y="65" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="url(#logoGradient)" filter="url(#glow)">
+                    LB
+                </text>
+            </svg>
+            <span class="logo-text">LUCKSON BWALYA</span>
+        </div>
+        <ul class="nav-links">
+            <li class="active" onclick="showSection('home')">Home</li>
+            <li onclick="showSection('about')">About</li>
+            <li onclick="showSection('projects')">Projects</li>
+            <li onclick="showSection('contact')">Contact</li>
+        </ul>
+        <div class="mobile-menu" onclick="toggleMenu()">
+            <span id="menu-icon">☰</span>
+        </div>
+    </nav>
+
+
+<!-- Mobile Navigation -->
+<div class="mobile-nav" id="mobileNav">
+    <ul>
+        <li class="active" onclick="showSection('home'); toggleMenu();">Home</li>
+        <li onclick="showSection('about'); toggleMenu();">About</li>
+        <li onclick="showSection('projects'); toggleMenu();">Projects</li>
+        <li onclick="showSection('contact'); toggleMenu();">Contact</li>
+    </ul>
+</div>
+
+<!-- Content -->
+<div class="content">
+    <!-- Home Section -->
+    <section id="home" class="section active">
+        <div class="hero">
+            <h1>LUCKSON BWALYA</h1>
+            <p class="subtitle">Front-End Developer | UI/UX Enthusiast</p>
+            <p style="color: #94a3b8; max-width: 600px; margin: 0 auto 2rem; line-height: 1.6;">
+                Crafting beautiful and intuitive digital experiences with clean code and creative design
+            </p>
+            <button class="cta-button" onclick="showSection('projects')">
+                View My Work
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-box">
+            <h2><p style="text-align: center;">About Me</p></h2>
+            <div class="about-content">
+                <p>
+                    I am a passionate web development and software engineering enthusiast, focused on becoming a skilled front-end developer. I have a strong dedication to crafting clean, intuitive user interfaces and seamless user experiences that engage and delight users. Through continuous learning and hands-on projects, I aim to bring creativity and precision to every digital interaction.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-box">
+            <h2><p style="text-align: center;">Projects</p></h2>
+            <p style="color: #94a3b8; margin-bottom: 2rem; line-height: 1.6;">
+                This project is showcasing a selection of my front-end development work, each project reflects my commitment to clean design and seamless user experiences. These projects demonstrate my skills in HTML, CSS, JavaScript, and UI/UX principles as I continue to grow in software engineering and web development.
+            </p>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>E-Commerce Platform</h3>
+                    <p>Modern shopping experience with responsive design</p>
+                    <div class="project-tech">HTML, CSS, JavaScript</div>
+                </div>
+                <div class="project-card">
+                    <h3>Weather Dashboard</h3>
+                    <p>Real-time weather information with clean UI</p>
+                    <div class="project-tech">React, API Integration</div>
+                </div>
+                <div class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>Personal portfolio with animations and transitions</p>
+                    <div class="project-tech">React, CSS Animations</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="section-box">
+            <h2>Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <a href="mailto:lucksonbwalya166@gmail.com">lucksonbwalya166@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <span>+260 972 427 030</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <span>+260 968 396 967</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📽️</span>
+                    <a href="https://www.tiktok.com/@lb2323" target="_blank">@lb2323</a>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📘</span>
+                    <a href="https://www.facebook.com/@Luckson Bwalya" target="_blank">@Luckson Bwalya</a>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">💼</span>
+                    <a href="https://www.instagram.com/@lucksonbwalya166" target="_blank">@lucksonbwalya166</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
